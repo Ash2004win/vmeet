@@ -1,0 +1,419 @@
+.app {
+  min-height: 100vh;
+  padding: 40px 20px;
+  background:
+    radial-gradient(circle at top, rgba(37, 99, 235, 0.12), transparent 32%),
+    #f8fafc;
+  color: #111827;
+}
+
+.brand-title {
+  margin: 0 0 32px;
+  text-align: center;
+  font-size: 56px;
+  font-weight: 800;
+  letter-spacing: 0;
+}
+
+.auth-card,
+.lobby-card {
+  width: min(100%, 460px);
+  margin: 0 auto;
+  padding: 28px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  box-shadow: 0 18px 45px rgba(15, 23, 42, 0.12);
+}
+
+.auth-header,
+.lobby-header {
+  margin-bottom: 22px;
+  text-align: center;
+}
+
+.auth-header h2,
+.lobby-header h2 {
+  margin: 0 0 8px;
+  font-size: 26px;
+}
+
+.auth-header p,
+.lobby-header p {
+  margin: 0;
+  color: #6b7280;
+  line-height: 1.5;
+}
+
+input {
+  width: 100%;
+  margin-bottom: 14px;
+  padding: 13px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  background: white;
+  color: #111827;
+  font-size: 16px;
+}
+
+input:focus {
+  outline: 2px solid #2563eb;
+  border-color: #2563eb;
+}
+
+button {
+  border: 0;
+  font: inherit;
+  cursor: pointer;
+}
+
+.primary-action {
+  width: 100%;
+  padding: 13px 16px;
+  border-radius: 6px;
+  background: #2563eb;
+  color: white;
+  font-weight: 700;
+}
+
+.primary-action:hover {
+  background: #1d4ed8;
+}
+
+.text-button {
+  width: 100%;
+  margin-top: 12px;
+  padding: 10px;
+  background: transparent;
+  color: #2563eb;
+  font-weight: 700;
+}
+
+.text-button:hover {
+  color: #1d4ed8;
+}
+
+.divider {
+  margin: 20px 0;
+  color: #6b7280;
+  text-align: center;
+  font-size: 14px;
+}
+
+.join-row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 10px;
+}
+
+.join-row input {
+  margin-bottom: 0;
+}
+
+.join-row button {
+  padding: 0 20px;
+  border-radius: 6px;
+  background: #111827;
+  color: white;
+  font-weight: 700;
+}
+
+.join-row button:hover {
+  background: #374151;
+}
+
+.user-bar {
+  width: min(100%, 640px);
+  margin: 0 auto 24px;
+  padding: 14px 16px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: center;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+}
+
+.user-bar p {
+  margin: 4px 0 0;
+  color: #6b7280;
+}
+
+.user-bar button {
+  padding: 10px 14px;
+  border-radius: 6px;
+  background: #e5e7eb;
+  color: #111827;
+  font-weight: 700;
+}
+
+.user-bar button:hover {
+  background: #d1d5db;
+}
+
+.meeting-screen {
+  height: 100vh;
+  min-height: 0;
+  overflow: hidden;
+  display: grid;
+  grid-template-rows: 64px minmax(0, 1fr) 76px;
+  background: #111827;
+  color: white;
+}
+
+.meeting-topbar {
+  height: 64px;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #0f172a;
+  border-bottom: 1px solid #1f2937;
+}
+
+.meeting-topbar div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.meeting-topbar span,
+.meeting-topbar p {
+  margin: 0;
+  color: #cbd5e1;
+  font-size: 14px;
+}
+
+.meeting-main {
+  min-height: 0;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 1fr;
+}
+
+.meeting-main.chat-open {
+  grid-template-columns: 1fr 360px;
+}
+
+.meeting-video-area {
+  min-height: 0;
+  overflow: hidden;
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.meeting-grid {
+  width: 100%;
+  max-height: 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+  overflow: auto;
+}
+
+.video-tile {
+  background: #020617;
+  border: 1px solid #1f2937;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.video-player {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #020617;
+}
+
+.video-tile p {
+  margin: 0;
+  padding: 10px 12px;
+  color: white;
+  background: #111827;
+}
+
+.meeting-chat {
+  min-height: 0;
+  background: #ffffff;
+  color: #111827;
+  border-left: 1px solid #e5e7eb;
+}
+
+.chat-panel {
+  height: 420px;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+}
+
+.meeting-chat .chat-panel {
+  height: calc(100% - 52px);
+  border: 0;
+  border-radius: 0;
+}
+
+.chat-panel h3 {
+  margin: 0;
+  padding: 14px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.chat-messages {
+  flex: 1;
+  padding: 12px;
+  overflow-y: auto;
+}
+
+.chat-message {
+  margin-bottom: 12px;
+}
+
+.chat-message strong {
+  display: block;
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.chat-message p {
+  margin: 4px 0 0;
+  padding: 8px;
+  background: #f1f5f9;
+  color: #111827;
+  border-radius: 8px;
+}
+
+.own-message p {
+  background: #dbeafe;
+}
+
+.chat-form {
+  display: flex;
+  gap: 8px;
+  padding: 12px;
+  border-top: 1px solid #e5e7eb;
+}
+
+.chat-form input {
+  margin-bottom: 0;
+}
+
+.chat-form button {
+  padding: 0 14px;
+  border-radius: 6px;
+  background: #2563eb;
+  color: white;
+  font-weight: 700;
+}
+
+.chat-form button:hover {
+  background: #1d4ed8;
+}
+
+.meeting-controls {
+  height: 76px;
+  flex-shrink: 0;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  background: #0f172a;
+  border-top: 1px solid #1f2937;
+}
+
+.control-button,
+.leave-button {
+  min-width: 78px;
+  padding: 9px 12px;
+  display: grid;
+  place-items: center;
+  gap: 4px;
+  border-radius: 8px;
+  background: #1f2937;
+  color: white;
+}
+
+.control-button:hover,
+.active-control {
+  background: #374151;
+}
+
+.leave-button {
+  background: #dc2626;
+}
+
+.leave-button:hover {
+  background: #b91c1c;
+}
+
+.control-button span,
+.leave-button span {
+  font-size: 12px;
+}
+
+.camera-off {
+  height: 100%;
+  display: grid;
+  place-items: center;
+  color: white;
+  background: #020617;
+  font-size: 18px;
+}
+
+@media (max-width: 900px) {
+  .meeting-main.chat-open {
+    grid-template-columns: 1fr;
+  }
+
+  .meeting-chat {
+    position: fixed;
+    right: 0;
+    top: 64px;
+    bottom: 76px;
+    width: min(100%, 360px);
+    z-index: 10;
+  }
+
+  .meeting-controls {
+    overflow-x: auto;
+    justify-content: flex-start;
+  }
+
+  .join-row {
+    grid-template-columns: 1fr;
+  }
+
+  .join-row button {
+    padding: 12px 20px;
+  }
+}
+
+.chat-drawer-header {
+  height: 52px;
+  padding: 0 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #ffffff;
+  color: #111827;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.chat-close-button {
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 6px;
+  background: #f1f5f9;
+  color: #111827;
+}
+
+.chat-close-button:hover {
+  background: #e5e7eb;
+}
